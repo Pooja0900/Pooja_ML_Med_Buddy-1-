@@ -1,2 +1,3 @@
 # Pooja_ML_Med_Buddy-1-
-ML Med Buddy Project
+This is the code repo for MedBuddy.ML designed for Heart Disease Prediction using Machine Learning.
+
